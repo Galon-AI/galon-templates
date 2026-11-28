@@ -1,0 +1,6 @@
+[
+  {"id": "p1", "title": "Blue running shoes", "description": "Light shoes for road running.", "category": "shoes"},
+  {"id": "p2", "title": "Red rain jacket", "description": "Waterproof jacket with a hood.", "category": "jackets"},
+  {"id": "p3", "title": "Navy blue sneakers", "description": "Canvas sneakers for every day.", "category": "shoes"},
+  {"id": "p4", "title": "Wool hiking socks", "description": "Warm socks for long walks.", "category": "socks"}
+]

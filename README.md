@@ -1,0 +1,40 @@
+# Galon templates
+
+**Your AI deploys for you.** Small templates that an AI assistant (Claude, ChatGPT, Cursor, VS Code…) deploys on Galon Cloud in one request, through the [Galon MCP server](https://github.com/Galon-AI/galon-mcp). Each one also deploys from a terminal with a short Node script.
+
+[![Deploy to Galon](.github/deploy-to-galon.svg)](https://cloud.galon.ai/cloud/signup)
+
+| Template | What it shows | Ask your AI |
+|---|---|---|
+| [`static-site`](static-site) | A static site as a private preview | "Deploy this folder on Galon and give me the preview link." |
+| [`function-hello`](function-hello) | A JavaScript function at its own HTTPS address | "Deploy index.js as a Galon function called hello." |
+| [`send-email`](send-email) | One email through the Galon Mail API | "Send a test email with Galon from hello@my-domain.com." |
+| [`search-index`](search-index) | A full-text search index of your own records | "Index products.json in Galon Search and find 'blue shoes'." |
+| [`django-coming-soon`](django-coming-soon) | Python apps (Django, FastAPI, Flask) | Coming soon |
+
+## Get started
+
+1. Create a Galon account: **[cloud.galon.ai/cloud/signup](https://cloud.galon.ai/cloud/signup)**.
+2. Connect your AI once ([setup for every client](https://cloud.galon.ai/mcp)), for example in Claude Code:
+
+   ```bash
+   claude mcp add --transport http galon https://api.galon.ai/v1/mcp
+   ```
+
+3. Open a template folder in your AI and paste the request from the table.
+
+Prefer the terminal? Each template has a script that reads a key from `GALON_API_KEY` (create a **test** key at [cloud.galon.ai/cloud/keys](https://cloud.galon.ai/cloud/keys)). Node 20 or later, no dependency.
+
+## From GitHub
+
+You can also connect a GitHub repository in the console (**Deploy › Import from GitHub**): each commit then builds a private preview.
+
+> About the button: it opens the Galon sign-up page. A one-click "deploy this repository" link is not available yet.
+
+## Good to know
+
+- Previews are private: open them from the console (**Visit**) or with a share link made there.
+- Going to production, publishing a function, making files public and deleting things wait for a person's approval when your AI is connected by sign-in.
+- Never put a key in a prompt, an issue or a commit.
+
+Docs: [cloud.galon.ai/cloud/docs](https://cloud.galon.ai/cloud/docs) · For language models: [cloud.galon.ai/llms.txt](https://cloud.galon.ai/llms.txt) · Licence: MIT
