@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an improvement or a new template.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - "static-site"
+        - "function-hello"
+        - "send-email"
+        - "search-index"
+        - "tools/deploy-static.mjs"
+        - "django-coming-soon"
+        - "Documentation"
+        - "New template"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: "Describe the task, ideally as the sentence you would say to your AI."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: "The change or template you have in mind."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: "Anything you tried or considered."
+    validations:
+      required: false

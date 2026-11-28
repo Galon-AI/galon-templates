@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Galon support
+    url: https://cloud.galon.ai/support
+    about: Questions about your account, a deploy or the console. We answer there.
+  - name: Email
+    url: mailto:contact@galon.ai
+    about: Write to contact@galon.ai. Never send an API key or a secret.
+  - name: Report a vulnerability
+    url: https://github.com/Galon-AI/galon-templates/security/advisories/new
+    about: Security issues are reported privately, never in a public issue.

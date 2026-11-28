@@ -1,0 +1,72 @@
+name: Bug report
+description: Something does not work as described.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **Never paste an API key, a token, a password or a private preview link here.** Security issues go to *Security › Report a vulnerability*, not to a public issue.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - "static-site"
+        - "function-hello"
+        - "send-email"
+        - "search-index"
+        - "tools/deploy-static.mjs"
+        - "django-coming-soon"
+        - "Documentation"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Where did you run it?
+      options:
+        - "Claude (web, desktop or mobile)"
+        - "Claude Code"
+        - "ChatGPT"
+        - "Cursor"
+        - "VS Code (GitHub Copilot)"
+        - "OpenAI Codex"
+        - "Gemini CLI"
+        - "Terminal (Galon CLI or Node script)"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: "What you asked or ran, what you expected, and what you got."
+      placeholder: |
+        I asked: ...
+        I expected: ...
+        I got: ...
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: "The exact error code and message, if any (for example `422 source_type_unsupported`). Remove any key or token first."
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: "The smallest steps that show the problem."
+    validations:
+      required: false
+  - type: input
+    id: request
+    attributes:
+      label: Request or deploy ID
+      description: Optional. The request ID or deploy ID shown in the error or in the console helps us find it.
+    validations:
+      required: false

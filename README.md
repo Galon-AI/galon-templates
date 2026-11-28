@@ -1,5 +1,7 @@
 # Galon templates
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-D9B65C)](LICENSE) [![Works with Claude | ChatGPT | Cursor | VS Code](https://img.shields.io/badge/works%20with-Claude%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20VS%20Code-1A1812)](https://cloud.galon.ai/mcp) [![MCP](https://img.shields.io/badge/MCP-server-D9B65C)](https://cloud.galon.ai/mcp.md) [![Start free](https://img.shields.io/badge/start-free-1A1812)](https://cloud.galon.ai/cloud/signup)
+
 **Your AI deploys for you.** Small templates that an AI assistant (Claude, ChatGPT, Cursor, VS Code…) deploys on Galon Cloud in one request, through the [Galon MCP server](https://github.com/Galon-AI/galon-mcp). Each one also deploys from a terminal with a short Node script.
 
 [![Deploy to Galon](.github/deploy-to-galon.svg)](https://cloud.galon.ai/cloud/signup)
