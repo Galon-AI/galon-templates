@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Deploy a static folder (index.html at its root) to a private Galon preview.
 // Zero dependencies: Node 20+ and the `tar` command. The key comes from GALON_API_KEY (test key with deploy:create).
-//   node deploy.mjs            # deploys the current folder
-//   node deploy.mjs dist       # deploys ./dist (Astro, Vite) or ./out (Next.js static export)
+// It lives OUTSIDE the site folder on purpose: a static site publishes only web files (HTML, CSS, JS, images...).
+//   node tools/deploy-static.mjs static-site   # from the root of this repository
+//   node tools/deploy-static.mjs dist          # ./dist (Astro, Vite) or ./out (Next.js static export)
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
@@ -14,7 +15,7 @@ const api = "https://api.galon.ai/v1";
 if (!key) throw new Error("Set GALON_API_KEY: a test key with deploy:create from https://cloud.galon.ai/cloud/keys");
 if (!existsSync(join(dir, "index.html"))) throw new Error(`${dir}/index.html not found: build the site first.`);
 
-const archive = execFileSync("tar", ["--exclude=./deploy.mjs", "--exclude=./README*", "-czf", "-", "-C", dir, "."],
+const archive = execFileSync("tar", ["--exclude=./README*", "--exclude=./*.md", "-czf", "-", "-C", dir, "."],
   { maxBuffer: 26 * 1024 * 1024 });
 // Same content, same key: running this script again never creates a second preview.
 const idem = "site-" + createHash("sha256").update(archive).digest("hex").slice(0, 40);
