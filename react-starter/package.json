@@ -1,0 +1,25 @@
+{
+  "name": "galon-react-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "React + Vite starter that deploys to a free Galon Cloud preview in one command.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.0",
+    "@vitejs/plugin-react": "4.7.0",
+    "jsdom": "26.1.0",
+    "vite": "6.4.1",
+    "vitest": "3.2.4"
+  }
+}

@@ -12,6 +12,9 @@
 | [`function-hello`](function-hello) | A JavaScript function at its own HTTPS address | "Deploy index.js as a Galon function called hello." |
 | [`send-email`](send-email) | One email through the Galon Mail API | "Send a test email with Galon from hello@my-domain.com." |
 | [`search-index`](search-index) | A full-text search index of your own records | "Index products.json in Galon Search and find 'blue shoes'." |
+| [`react-starter`](react-starter) | A React 19 + Vite app with tests and a strict security policy | "Build this React app and deploy it on Galon." |
+| [`python-api-starter`](python-api-starter) | A FastAPI REST API with tests, ready for a server app | "Deploy this FastAPI API on Galon and give me its address." |
+| [`ai-chatbot`](ai-chatbot) | A chat page and a Galon Function that calls Galon AI | "Deploy this chatbot on Galon with a spending cap." |
 | [`django-coming-soon`](django-coming-soon) | Python apps (Django, FastAPI, Flask) | Coming soon |
 
 ## Get started

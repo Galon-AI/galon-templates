@@ -1,0 +1,13 @@
+{
+  "name": "galon-ai-chatbot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI chatbot template: a static page and a Galon Function calling Galon AI chat completions.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/chat.test.mjs",
+    "configure": "node scripts/configure.mjs"
+  }
+}
